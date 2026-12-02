@@ -64,6 +64,8 @@ const materialsData = [
                     { name: 'Задания ИДЗ Гл1-4', type: 'Вспомогательные', link: 'Mat/Xim/Zadanya_idz.pdf' },
                     { name: 'Задания ИДЗ Гл5-6', type: 'Вспомогательные', link: 'Mat/Xim/Idz_5-6.pdf' },
                     { name: 'Задания ИДЗ Гл7-8', type: 'Вспомогательные', link: 'Mat/Xim/IMG_3667.pdf' },
+                    { name: 'Задания ИДЗ Гл9-10', type: 'Вспомогательные', link: 'Mat/Xim/9-10.pdf' },
+                    { name: 'Задания ИДЗ Гл11-12', type: 'Вспомогательные', link: 'Mat/Xim/11-12.pdf' },
                 ]
             },
             {
